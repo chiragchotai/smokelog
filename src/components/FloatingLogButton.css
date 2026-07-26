@@ -1,0 +1,20 @@
+.fab {
+  position: fixed;
+  right: calc(20px + var(--safe-right));
+  bottom: calc(var(--tab-bar-height) + var(--safe-bottom) + 16px);
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #06120d;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+  z-index: 9;
+}
+
+.fab:active {
+  transform: scale(0.94);
+}

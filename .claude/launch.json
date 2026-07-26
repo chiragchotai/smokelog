@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "smokelog-dev",
+      "runtimeExecutable": "C:\\BruteQuit\\.claude\\dev-server.cmd",
+      "runtimeArgs": [],
+      "port": 5173
+    },
+    {
+      "name": "smokelog-preview",
+      "runtimeExecutable": "C:\\BruteQuit\\.claude\\preview-server.cmd",
+      "runtimeArgs": [],
+      "port": 4173
+    }
+  ]
+}
