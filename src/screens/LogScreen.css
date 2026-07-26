@@ -1,0 +1,54 @@
+.log-screen {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.log-tally {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.log-tally-today {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.log-tally-since {
+  font-size: 13px;
+  color: var(--text-dim);
+}
+
+.log-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.log-btn {
+  flex: 1;
+  padding: 28px 0;
+  border-radius: 18px;
+  font-size: 19px;
+  font-weight: 700;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+}
+
+.log-btn:active {
+  transform: scale(0.97);
+  background: var(--accent-bg);
+  border-color: var(--accent);
+}
+
+.log-btn-cigarette {
+  color: var(--text);
+}
+
+.log-btn-joint {
+  color: var(--text);
+}
+
+.log-history {
+  margin-top: 4px;
+}

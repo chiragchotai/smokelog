@@ -1,0 +1,63 @@
+.detail-sheet {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.detail-sheet h2 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.detail-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.detail-section-label {
+  font-size: 13px;
+  color: var(--text-dim);
+}
+
+.detail-note {
+  width: 100%;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 14px;
+  resize: none;
+}
+
+.detail-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.detail-btn-skip,
+.detail-btn-save,
+.detail-btn-delete {
+  flex: 1;
+  padding: 13px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.detail-btn-skip {
+  background: var(--bg-card);
+  color: var(--text-dim);
+}
+
+.detail-btn-save {
+  background: var(--accent);
+  color: #06120d;
+}
+
+.detail-btn-delete {
+  background: var(--bg-card);
+  color: var(--danger-neutral);
+  flex: 0 0 auto;
+}
