@@ -1,0 +1,25 @@
+.stat-tile {
+  flex: 1;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.stat-tile-value {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.stat-tile-label {
+  font-size: 12px;
+  color: var(--text-dim);
+}
+
+.stat-tile-delta {
+  font-size: 11px;
+  color: var(--text-faint);
+}

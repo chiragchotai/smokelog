@@ -1,0 +1,43 @@
+.stats-empty {
+  color: var(--text-faint);
+  font-size: 14px;
+}
+
+.stats-tiles {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.stats-section {
+  margin-bottom: 28px;
+}
+
+.stats-section h2 {
+  font-size: 14px;
+  color: var(--text-dim);
+  margin: 0 0 10px;
+  font-weight: 600;
+}
+
+.stats-caption {
+  font-size: 11px;
+  color: var(--text-faint);
+  margin: -6px 0 8px;
+}
+
+.stats-export-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.stats-export-btn:disabled {
+  opacity: 0.6;
+}

@@ -8,6 +8,15 @@ const base = process.env.VITE_BASE || '/smokelog/'
 
 export default defineConfig({
   base,
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          recharts: ['recharts']
+        }
+      }
+    }
+  },
   plugins: [
     react(),
     VitePWA({

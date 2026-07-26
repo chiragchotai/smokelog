@@ -24,6 +24,19 @@
 @media (prefers-color-scheme: light) {
   :root {
     color-scheme: light;
+
+    --bg: #f6f8f7;
+    --bg-elevated: #eef2f0;
+    --bg-card: #ffffff;
+    --border: #dbe3df;
+    --text: #10201b;
+    --text-dim: #45564f;
+    --text-faint: #7c8b85;
+    --accent: #1f9d68;
+    --accent-dim: #16724a;
+    --accent-bg: #e3f5ec;
+    --warn: #96650b;
+    --danger-neutral: #8a5a32;
   }
 }
 
